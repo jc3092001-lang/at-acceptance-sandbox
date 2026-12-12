@@ -9,4 +9,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run tests
-        run: echo "minimal CI passed"
+        run: echo "intentional failure"; exit 1
